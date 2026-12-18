@@ -1,4 +1,4 @@
-FROM php:8.3-apache
+FROM php:8.3.38-apache
 
 # ตั้งค่า Timezone เป็น Asia/Bangkok และเปิดใช้งาน Apache mod_rewrite / headers / alias
 RUN ln -snf /usr/share/zoneinfo/Asia/Bangkok /etc/localtime && echo "Asia/Bangkok" > /etc/timezone \
